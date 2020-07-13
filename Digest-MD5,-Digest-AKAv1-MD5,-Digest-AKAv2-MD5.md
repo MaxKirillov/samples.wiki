@@ -1,6 +1,4 @@
-# AKAv1-MD5/AKAv2-MD5 Digest essentials
-AKA = Authentication and Key Agreement
-
+# Digest basics
 ## Digest MD5 itself
 ### Basic digest with no QOP (Quality Of Protection)
 

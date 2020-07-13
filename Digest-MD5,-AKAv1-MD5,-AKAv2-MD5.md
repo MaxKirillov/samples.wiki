@@ -26,7 +26,7 @@ response = MD5(HA1:nonce:nonceCount:cnonce:qop:HA2)
 ### Resume:
 If QOP value is 'auth' or 'auth-int' response calculation will be different from unspecified QOP. 'auth' and 'auth-int' are different in HA2 calculation.
 
-# HA1 password and PRF
+# HA1 password
 PRF stands for Pseudo Random Function and MD5 in this case.
 Difference between basic Digest, AKAv1 digest and AKAv2 digest is a password in HA1.
 

@@ -29,7 +29,7 @@ response = MD5(HA1:nonce:nonceCount:cnonce:qop:HA2)
 ### Resume:
 If QOP value is 'auth' or 'auth-int' response calculation will be different from unspecified QOP. 'auth' and 'auth-int' QOP difference in HA2 calculation.
 
-# HA1 password
+## HA1 password
 Difference between basic MD5 digest, AKAv1-MD5 digest and AKAv2-MD5 digest is a password in HA1.
 
 ### MD5 HA1 password

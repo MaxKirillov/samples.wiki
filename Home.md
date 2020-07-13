@@ -1,4 +1,5 @@
 # AKAv1-MD5/AKAv2-MD5 Digest essentials
+AKA = Authentication and Key Agreement
 
 ## Digest MD5 itself
 ### Basic digest with no QOP (Quality Of Protection)
@@ -43,6 +44,5 @@ AKAv2-MD5 uses value calculated this way:
 
 `password = PRF(XRES||IK||CK,"http-digest-akav2-password")`
 
-PRF is MD5 in this case. There is a lot controversial information about how to calculate password for AKAv2...
+PRF is HMAC-MD5 in this case. So HMAC needs to be created from concatenation of XRES||IK||CK and then updated with a string "http-digest-akav2-password"
 
-PRF(XRES||IK||CK,"http-digest-akav2-password") VS. (XRES||IK||CK)

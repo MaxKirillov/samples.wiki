@@ -29,17 +29,19 @@ response = MD5(HA1:nonce:nonceCount:cnonce:qop:HA2)
 ### Resume:
 If QOP value is 'auth' or 'auth-int' response calculation will be different from unspecified QOP. 'auth' and 'auth-int' QOP difference in HA2 calculation.
 
-# Digest AKAv1-MD5
+# Digest MD5
 Difference between basic MD5 digest, AKAv1-MD5 digest and AKAv2-MD5 digest is a password in HA1.
 
 Basic MD5 digest uses a password provided by user:
 
 `password = "userSecret"`
 
+# Digest AKAv1-MD5
 AKAv1 uses plain expected result (XRES) as a password:
 
 `password = XRES`
 
+# Digest AKAv2-MD5
 AKAv2-MD5 uses value calculated this way:
 
 `password = PRF(XRES||IK||CK,"http-digest-akav2-password")`

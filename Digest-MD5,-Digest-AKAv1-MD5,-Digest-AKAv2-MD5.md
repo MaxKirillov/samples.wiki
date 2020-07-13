@@ -24,6 +24,9 @@ HA2 = MD5(method:digestURI:MD5(entityBody))
 
 response = MD5(HA1:nonce:nonceCount:cnonce:qop:HA2)
 
+_Note auth-int:_
+_Empty string can also be hashed with MD5)_
+
 ### Resume:
 If QOP value is 'auth' or 'auth-int' response calculation will be different from unspecified QOP. 'auth' and 'auth-int' QOP difference in HA2 calculation.
 

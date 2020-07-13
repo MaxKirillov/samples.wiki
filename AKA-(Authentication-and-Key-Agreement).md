@@ -42,7 +42,7 @@ AKAv1 uses plain expected result (XRES) as a password:
 
 `password = XRES`
 
-### Digest HA1 AKAv2-MD5
+### Digest HA1 AKAv2-MD5 password
 AKAv2-MD5 uses value calculated this way:
 
 `password = PRF(XRES||IK||CK,"http-digest-akav2-password")`
